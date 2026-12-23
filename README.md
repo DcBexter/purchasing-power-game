@@ -1,5 +1,9 @@
 # No pain, no gain?
 
+[![Build](https://img.shields.io/github/actions/workflow/status/DcBexter/purchasing-power-game/maintenance.yml?branch=skeleton&label=Build)](../../actions/workflows/maintenance.yml)
+[![Security](https://img.shields.io/github/actions/workflow/status/DcBexter/purchasing-power-game/codeql.yml?branch=skeleton&label=Security)](../../actions/workflows/codeql.yml)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-support-FF5E5B?logo=kofi&logoColor=white)](https://ko-fi.com/DcBexter)
+
 Historical newsgame created at the Deutsche Welle hackathon in Bonn. Preserved as a portfolio project on the `skeleton` branch.
 
 Original [AWS demo](https://s3.eu-central-1.amazonaws.com/bonn-hackathon/index.html), not verified as a current deployment.
