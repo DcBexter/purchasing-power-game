@@ -71,7 +71,7 @@ const CountryPosition = (props: { country: Country, position: number, key: numbe
   const zindex = 999999 - Math.round(Math.abs(props.position));
   return (
     <div className="flag" style={`left: ${bandedPosition}%; z-index: ${zindex}`}>
-      <img src={props.country.flag}/>
+      <img src={props.country.flag} alt={props.country.name}/>
     </div>
   );
 };

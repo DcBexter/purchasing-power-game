@@ -57,7 +57,7 @@ const renderWelcome = (currentCountry: Country, onCountrySelected: (country: Cou
         Imagine the phone you are holding is a wrench and you are <em>medium skilled</em> assembly line worker.
       </p>
       <p>
-        <img id="phone" src="img/phonewrench.png"/>
+        <img id="phone" src="img/phonewrench.png" alt=""/>
       </p>
       <p>
         Now, try to tighten some bolts by turning your phone like a wrench!
@@ -126,7 +126,7 @@ const renderPostGame = () => {
         href="https://feb.kuleuven.be/public/N07057/CV/vb11wd.pdf">Africa</a>, the <a
         href="https://www.bls.gov/opub/btn/volume-6/pdf/understanding-the-labor-productivity-and-compensation-gap.pdf">United
         States</a> and <a
-        href="http://www.ilo.org/wcmsp5/groups/public/@dgreports/@dcomm/@publ/documents/publication/wcms_537846.pdf"> all
+        href="https://www.ilo.org/wcmsp5/groups/public/@dgreports/@dcomm/@publ/documents/publication/wcms_537846.pdf"> all
         over the world</a>.
       </p>
       <div className="share-buttons">
