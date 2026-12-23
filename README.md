@@ -8,6 +8,10 @@ Historical newsgame created at the Deutsche Welle hackathon in Bonn. Preserved a
 
 Original [AWS demo](https://s3.eu-central-1.amazonaws.com/bonn-hackathon/index.html), not verified as a current deployment.
 
+## Play
+
+Download [`purchasing-power-game.zip`](https://github.com/DcBexter/purchasing-power-game/releases/latest/download/purchasing-power-game.zip), extract it and put the files on any web server, for example with `npx serve` in the extracted folder.
+
 ## Build and test
 
 Preact 8 and Bootstrap 4 remain the historical UI. Build uses Node 24, TypeScript 6, Webpack 5 and Dart Sass. Run `npm ci`, `npm run build`, `npm run prod` and `npm test`. `npm run dev` serves `public/` on port 4200. Karma needs Chrome/Chromium; set `CHROME_BIN` when its executable is outside the standard location.
@@ -22,4 +26,4 @@ PRs, pushes to `skeleton` and weekly runs validate workflows, JavaScript config 
 
 Renovate proposes CI and npm application dependency updates. Coupled build and test packages share one update group, including major and minor updates, so incompatible loader/compiler versions are checked together. All managed updates, including major, application and security updates, may auto-merge after **Required maintenance** and **CodeQL** pass. Dependabot handles available security updates. Real-device gameplay and deployment compatibility remain unverified.
 
-No publishing, automatic production deployment or release. Scheduled workflow and update configuration become effective after merge.
+Pushing a tag such as `v1.0.0` builds the game and publishes it as a [release](../../releases). There is no automatic deployment. Scheduled workflow and update configuration become effective after merge.
