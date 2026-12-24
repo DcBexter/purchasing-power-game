@@ -21,4 +21,4 @@ To just have a look on the computer, open `index.html` from the extracted folder
 
 ---
 
-[Report a problem](../../issues) · [For developers](CONTRIBUTING.md)
+[Report a problem](../../issues) · [For developers](CONTRIBUTING.md) · [More software](https://dcbexter.github.io/en/)
