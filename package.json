@@ -50,7 +50,7 @@
     "webpack": "^5.112.2",
     "webpack-cli": "^7.2.3",
     "webpack-dev-server": "~6.1.0",
-    "webpack-node-externals": "^1.7.2"
+    "webpack-node-externals": "^3.0.0"
   },
   "overrides": {
     "karma-webpack": {
